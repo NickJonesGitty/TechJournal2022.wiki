@@ -3,7 +3,7 @@ You can create directories and files in the cmd then push to GitHub.
 You can files in GitHub and pull them to the cmd.
 
 
-Installing Git: UBUNTU
+* Installing Git: UBUNTU
 
 sudo apt install git-all
 
@@ -11,7 +11,7 @@ To pull/clone a git repo: git clone https://github.com/username/repo
 
 To Push a repo to GitHub
 
-1. go into directory you want to push
+go into directory you want to push
 
 git add .
 
@@ -23,11 +23,14 @@ git config user.name github username
 
 git commit -m "push description"
 
-Recover deleted local files: git checkout . 
+* Recover deleted local files: 
+
+
+git checkout . 
 
 
 
-Installing Git: Windows 
+* Installing Git: Windows 
 download/install 64bit of Git
 use default settings
 
@@ -36,11 +39,12 @@ To pull/clone a git repo: git clone https://github.com/username/repo
 
 
 
-Installing Git: Centos7
+* Installing Git: Centos7
+
 sudo yum install git-all (or just git)
 
 
-How to Create RSA keypair: Centos7
+* How to Create RSA keypair: Centos7
 
 cd into /linux/public-keys directory
 
