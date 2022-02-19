@@ -26,6 +26,7 @@ git commit -m "push description"
 Recover deleted local files: git checkout . 
 
 
+
 Installing Git: Windows 
 download/install 64bit of Git
 use default settings
@@ -34,12 +35,15 @@ open Git Bash
 To pull/clone a git repo: git clone https://github.com/username/repo
 
 
+
 Installing Git: Centos7
 sudo yum install git-all (or just git)
 
 
 How to Create RSA keypair: Centos7
+
 cd into /linux/public-keys directory
+
 ssh-keygen -t rsa -C "where to store it"
 
 
