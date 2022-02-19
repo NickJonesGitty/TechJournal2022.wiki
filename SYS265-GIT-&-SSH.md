@@ -10,11 +10,17 @@ sudo apt install git-all
 To pull/clone a git repo: git clone https://github.com/username/repo
 
 To Push a repo to GitHub
+
 1. go into directory you want to push
+
 git add .
+
 git status (look for modified or committed changes)
+
 git config user.email emaail@gmail.com
+
 git config user.name github username 
+
 git commit -m "push description"
 
 Recover deleted local files: git checkout . 
