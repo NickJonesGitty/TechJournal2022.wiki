@@ -1,9 +1,10 @@
 Git has many uses across multiple Operating systems. 
-You can create directories and files in the cmd then push to GitHub
-You can files in GitHub and pull them to the cmd
+You can create directories and files in the cmd then push to GitHub.
+You can files in GitHub and pull them to the cmd.
 
 
 Installing Git: UBUNTU
+
 sudo apt install git-all
 
 To pull/clone a git repo: git clone https://github.com/username/repo
