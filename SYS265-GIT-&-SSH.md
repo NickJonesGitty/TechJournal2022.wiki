@@ -5,28 +5,30 @@ You can create files in GitHub and pull them to the cmd as well.
 
 **Installing Git: UBUNTU**
 
-sudo apt install git-all
+* sudo apt install git-all
 
-To pull/clone a git repo: git clone https://github.com/username/repo
+To pull/clone a git repo:
+
+* git clone https://github.com/username/repo
 
 To Push a repo to GitHub
 
 go into directory you want to push
 
-git add .
+* git add .
 
-git status (look for modified or committed changes)
+* git status (look for modified or committed changes)
 
-git config user.email emaail@gmail.com
+* git config user.email emaail@gmail.com
 
-git config user.name github username 
+* git config user.name github username 
 
-git commit -m "push description"
+* git commit -m "push description"
 
 **Recover deleted local files: **
 
 
-git checkout . 
+* git checkout . 
 
 
 
@@ -35,21 +37,24 @@ download/install 64bit of Git
 use default settings
 
 open Git Bash
-To pull/clone a git repo: git clone https://github.com/username/repo
+To pull/clone a git repo
+
+* git clone https://github.com/username/repo
 
 
 
 **Installing Git: Centos7**
 
-sudo yum update
-sudo yum install git-all 
+* sudo yum update
+* sudo yum install git-all 
 
 
 **How to Create RSA keypair: Centos7**
 
 cd into /linux/public-keys directory
 
-ssh-keygen -t rsa -C "where to store it"
+* ssh-keygen -t rsa -C "where to store it"
+
 The created key can be pushed to github
 Any User with user associated private key can login without a password.
 
@@ -70,6 +75,10 @@ Use Following Commands for User privileges:
 - sudo chmod 700 /home/User131/.ssh
 - sudo chmod 600 /home/User131/.ssh/authorized_keys
 - sudo chwon -R User131:User131 /home/User131/.ssh
+
+On Ubuntu has _PermitRootLogin_ set to disabled by default
+
+On Centos7 the _PermitRootLogin _must be manually set to disabled 
 
 Passwordless login for that user should now be accessible. 
 
