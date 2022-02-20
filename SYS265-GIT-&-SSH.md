@@ -1,7 +1,15 @@
+# GIT cloning,pushing,pulling and general uses 
+
+
+
+
+
 Git has many uses across multiple Operating systems. 
 You can create directories and files in the cmd then push to GitHub.
 You can create files in GitHub and pull them to the cmd as well. 
 
+**A bullet point should be typed into the cmd** 
+(although durectories and users will be different so read carfully)
 
 **Installing Git: UBUNTU**
 
@@ -48,7 +56,7 @@ To pull/clone a git repo
 * sudo yum update
 * sudo yum install git-all 
 
-
+# SSH passwordless user creation
 **How to Create RSA keypair: Centos7**
 
 cd into /linux/public-keys directory
