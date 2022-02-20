@@ -1,2 +1,1 @@
-This Lab worked through the cloning, pulling, and pushing off centos, windows, and ubuntu files to an online repository on GitHub. I also used a users private
-key to give individual users the ability to be ssh'd into via no password necessary. 
+SYS265 Git and SSH 
