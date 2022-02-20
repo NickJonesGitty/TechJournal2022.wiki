@@ -3,7 +3,7 @@ You can create directories and files in the cmd then push to GitHub.
 You can create files in GitHub and pull them to the cmd as well. 
 
 
-* Installing Git: UBUNTU
+*** Installing Git: UBUNTU**
 
 sudo apt install git-all
 
@@ -23,14 +23,14 @@ git config user.name github username
 
 git commit -m "push description"
 
-* Recover deleted local files: 
+* **Recover deleted local files: **
 
 
 git checkout . 
 
 
 
-* Installing Git: Windows 
+* **Installing Git: Windows **
 download/install 64bit of Git
 use default settings
 
@@ -39,13 +39,13 @@ To pull/clone a git repo: git clone https://github.com/username/repo
 
 
 
-* Installing Git: Centos7
+* **Installing Git: Centos7**
 
 sudo yum update
 sudo yum install git-all 
 
 
-* How to Create RSA keypair: Centos7
+*** How to Create RSA keypair: Centos7**
 
 cd into /linux/public-keys directory
 
@@ -53,7 +53,9 @@ ssh-keygen -t rsa -C "where to store it"
 The created key can be pushed to github
 Any User with user associated private key can login without a password.
 
-**Create RSA Key Login User: ubuntu**
+_**Create RSA Key Login User: ubuntu**_
+
+This can be used in an ssh session, where anyone with the username could login without a password
 
 _useradd -m -d /home/"user directory (nicholas)" -s /bin/bash "User131"
 
