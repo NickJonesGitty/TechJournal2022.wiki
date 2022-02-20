@@ -1,6 +1,6 @@
 Git has many uses across multiple Operating systems. 
 You can create directories and files in the cmd then push to GitHub.
-You can files in GitHub and pull them to the cmd.
+You can create files in GitHub and pull them to the cmd as well. 
 
 
 * Installing Git: UBUNTU
@@ -41,7 +41,8 @@ To pull/clone a git repo: git clone https://github.com/username/repo
 
 * Installing Git: Centos7
 
-sudo yum install git-all (or just git)
+sudo yum update
+sudo yum install git-all 
 
 
 * How to Create RSA keypair: Centos7
@@ -49,6 +50,26 @@ sudo yum install git-all (or just git)
 cd into /linux/public-keys directory
 
 ssh-keygen -t rsa -C "where to store it"
+The created key can be pushed to github
+Any User with user associated private key can login without a password.
+
+**Create RSA Key Login User: ubuntu**
+
+_useradd -m -d /home/"user directory (nicholas)" -s /bin/bash "User131"
+
+Create .ssh directory on User131
+
+Create an authorized_keys file in the .ssh directory
+
+Copy the your private key into the /home/User131/.ssh/authorized_keys file
+
+Use Following Commands for User privileges: 
+
+- sudo chmod 700 /home/User131/.ssh
+- sudo chmod 600 /home/User131/.ssh/authorized_keys
+- sudo chwon -R User131:User131 /home/User131/.ssh
+
+Passwordless login for that user should now be accessible. 
 
 
 
