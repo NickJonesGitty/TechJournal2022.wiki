@@ -45,6 +45,20 @@ Inventory.txt (hosts) can be organized by type rather than name. To do this, use
 [webmin]
 ansible2-nicholas
 
-This will add ansible2 only to the webmin group, therefore every host in a group can be selected at once. 
+This will add ansible2 only to the webmin group, therefore every host in a group can be selected at once, or in this case, just ansible2 will be affected
+
+Ansible-Galaxy
+
+Simple Administration Tool
+- ansible-galaxy install semuadmin.webmin -p roles/
+
+Installs semuadmin.webmin and stores the installation in the roles directory
+
+Creating A Playbook:
+
+In the same directory that the installed semuadmin.webmin is in, create a webmin.yml file that will serve as our playbook. Since we are using Rocky instead of RedHat, we will have to configure /roles/semuadmin.webmin/tasks/webmin.yml file. Replace any os_families properties = RedHat to = Rocky. 
+
+Execute the playbook (from ansible directory)
+- ansible-playbook -i inventory.txt roles/webmin.yml
 
 
