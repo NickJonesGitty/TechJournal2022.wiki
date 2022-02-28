@@ -112,6 +112,10 @@ host_key_checking = false
 
 Rerunning the ansible win ping on the windows group of the host file... both mgmt and wks should ping and pong 
 
+Software Deployment Using win_chocolatey 
+
+**Bear in mind, the public chocolatey servers rate limit connections.  If you get a failure, take a break, go for a 5 mile run, come back and try again.  Don't just repeat over and over, as you will make them mad.**
+
 
 
 
