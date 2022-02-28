@@ -61,4 +61,64 @@ In the same directory that the installed semuadmin.webmin is in, create a webmin
 Execute the playbook (from ansible directory)
 - ansible-playbook -i inventory.txt roles/webmin.yml
 
+Playbook run should end with a Reboot machine Task
+
+Webmin should now e accessible from a bridged browser (or host that you ssh from, in this case mgmt01 or wks01)
+
+In a browser, browse to ansible2-nicholas.nicholas.local:10000 (Webmin uses default port 10000)
+Make sure the firewall rules are updated to allow port 10000
+
+Log in to the Webmin interface with root and ansible2's default root password (In this case Ch@mpl@1n!22)
+
+Once logged in, a small system information chart should be on the dashboard with CPU, real memory, virtual memory, and local disk space.
+
+A different galaxy role can be deployed to ansible1. Another ansible-galaxy can be installed, and a playbook can be set up to deploy these roles on different boxes under different groups. 
+
+Preparing MGMT and WKS for ansible (both windows based OS)
+
+All windows machines should individually have OpenSSH server installed. 
+If not, the following commands ran from an administrative PowerShell prompt will do so now. 
+
+- Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+- Start-Service sshd
+- Set-Service -Name sshd -StartupType 'Automatic'
+
+In the same administrative prompt, run these commands to change the default SSH shell to PowerShell. 
+
+- Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
+- New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+
+SSH'ing from centos/ubuntu into an mgmg powershell promt should now be possible 
+- ssh nicholas.jones-adm@nicholas.local@mgmt01-nicholas
+
+This is in the form of ssh (username)@(domain)@(hostname)
+
+the host file (inventory.txt) can be edited to add mgmt01-nicholas under the windows group. 
+
+A windows ping should be possible now using SSH
+- ansible windows -i inventory.txt -m win_ping -u nicholas.jones-adm@nicholas.local --ask-pass
+
+This should return a successful ping and pong 
+
+wks01 should also now be added to the host file under the windows group with mgmt01
+
+Re-running the win_ping on the windows group machines will now generate an error "using a SSH password instead of a key is not possible..."
+
+This can be fixed by creating a ansible.cfg file in the ansible directory with the following lines...
+These lines ignore unknown hosts on the current machine, therefore wks01 being "unknown" allows ssh to pass 
+
+[defaults]
+host_key_checking = false
+
+Rerunning the ansible win ping on the windows group of the host file... both mgmt and wks should ping and pong 
+
+
+
+
+
+
+
+
+
+
 
