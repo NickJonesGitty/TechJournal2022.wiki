@@ -40,7 +40,9 @@ Use `Move-ADObject` with the `-Identity` and `-TargetPath` parameters
 
 - `Move-ADObject -Identity "CN=(item you want to move),OU=(OU where that item resides),DC=nicholas,DC=local" -TargetPath "OU=(what OU to put the item in),DC=nicholas,DC=local"`
 
-### To Update policies on local machines, run this command in the CMD. This will require a post-output restart: 
+### To Update policies on local machines, run this command in the CMD. 
+
+This will require a post-output restart: 
 
 - `gpupdate /force`
 
